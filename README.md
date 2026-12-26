@@ -57,16 +57,27 @@
 - [![CSS][css-shield]][css-url]
 - [![JavaScript][js-shield]][js-url]
 
+[html-shield]:https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white
+[html-url]:https://developer.mozilla.org/en-US/docs/Web/HTML
+[css-shield]:https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white
+[css-url]: https://developer.mozilla.org/en-US/docs/Web/CSS
+[js-shield]:https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E
+[js-url]: https://developer.mozilla.org/en-US/docs/Web/JavaScript
+
 ## Versioning
 This website follows [Semantic Versioning](https://semver.org/). You can view the full [Changelog][changelog-url] for details on each website version.
 
 ## Contributing
 Contributions are Always Welcome! Please read both [Code of Conduct][code-of-conduct-url] and [CONTRIBUTING.md][contributing-url] before contributing.
+
 ### Top Contributors
 [![Top Contributors][top-contributors]][contributors-url]
 
 ## Star History
 [![Star History Chart][star-history-chart]][star-history-url]
+
+[star-history-chart]: https://api.star-history.com/svg?repos=ArsenTech/arsentech.github.io&type=Date
+[star-history-url]: https://api.star-history.com/svg?repos=ArsenTech/arsentech.github.io&type=Date
 
 ## License
 Distributed under the MIT License. See [LICENSE.md][license-url] for more information.
@@ -84,36 +95,28 @@ Distributed under the MIT License. See [LICENSE.md][license-url] for more inform
 > Patreon [ArsenTech][patreon-url] &nbsp;&middot;&nbsp;
 > [ArsenTech's Website][website-url]
 
-<!-- Markdown Links -->
-[star-history-chart]: https://api.star-history.com/svg?repos=ArsenTech/arsentech.github.io&type=Date
-[star-history-url]: https://api.star-history.com/svg?repos=ArsenTech/arsentech.github.io&type=Date
+<!-- Markdown Badges -->
+[sponsors-badge]: https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86&style=for-the-badge
 [contributors-shield]: https://img.shields.io/github/contributors/ArsenTech/arsentech.github.io.svg?style=for-the-badge&color=%2322b455
-[contributors-url]: https://github.com/ArsenTech/arsentech.github.io/graphs/contributors
-[top-contributors]: https://contrib.rocks/image?repo=arsentech/arsentech.github.io
 [forks-shield]: https://img.shields.io/github/forks/ArsenTech/arsentech.github.io.svg?style=for-the-badge&color=%2322b455
-[forks-url]: https://github.com/ArsenTech/arsentech.github.io/network/members
 [stars-shield]: https://img.shields.io/github/stars/ArsenTech/arsentech.github.io.svg?style=for-the-badge&color=%2322b455
-[stars-url]: https://github.com/ArsenTech/arsentech.github.io/stargazers
 [issues-shield]: https://img.shields.io/github/issues/ArsenTech/arsentech.github.io.svg?style=for-the-badge
-[issues-url]: https://github.com/ArsenTech/arsentech.github.io/issues
 [license-shield]: https://img.shields.io/github/license/ArsenTech/arsentech.github.io?color=%2322b455&style=for-the-badge
-[license-url]: https://github.com/ArsenTech/arsentech.github.io/blob/main/LICENSE.md
 [created-at-shield]: https://img.shields.io/github/created-at/ArsenTech/arsentech.github.io?style=for-the-badge
 [repo-size-shield]: https://img.shields.io/github/repo-size/ArsenTech/arsentech.github.io?style=for-the-badge
+
+<!-- Markdown Links -->
+[contributors-url]: https://github.com/ArsenTech/arsentech.github.io/graphs/contributors
+[top-contributors]: https://contrib.rocks/image?repo=arsentech/arsentech.github.io
+[forks-url]: https://github.com/ArsenTech/arsentech.github.io/network/members
+[stars-url]: https://github.com/ArsenTech/arsentech.github.io/stargazers
+[issues-url]: https://github.com/ArsenTech/arsentech.github.io/issues
+[license-url]: https://github.com/ArsenTech/arsentech.github.io/blob/main/LICENSE.md
 [code-of-conduct-url]: https://github.com/ArsenTech/arsentech.github.io/blob/main/CODE_OF_CONDUCT.md
 [contributing-url]: https://github.com/ArsenTech/arsentech.github.io/blob/main/CONTRIBUTING.md
 [changelog-url]: https://github.com/ArsenTech/arsentech.github.io/blob/main/CHANGELOG.md
 [website-url]: https://arsentech-yt.vercel.app
 [sponsors-link]: https://github.com/sponsors/ArsenTech
-[sponsors-badge]: https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86&style=for-the-badge
-
-<!-- Languages -->
-[html-shield]:https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white
-[html-url]:https://developer.mozilla.org/en-US/docs/Web/HTML
-[css-shield]:https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white
-[css-url]: https://developer.mozilla.org/en-US/docs/Web/CSS
-[js-shield]:https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E
-[js-url]: https://developer.mozilla.org/en-US/docs/Web/JavaScript
 
 <!-- External Links -->
 [yt-shield]: https://img.shields.io/badge/ArsenTech%20-222222.svg?&style=for-the-badge&logo=YouTube&logoColor=%23FF0000
